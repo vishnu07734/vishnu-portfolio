@@ -1,2 +1,20 @@
 # vishnu-portfolio
-A modern and responsive personal portfolio website inspired by Apple's WWDC design, built with HTML, CSS, and JavaScript, featuring glassmorphism UI, project showcase, and seamless user experience.
+✨ Apple WWDC-Inspired Personal Portfolio
+
+A premium, responsive portfolio and blog website built with HTML, CSS, and JavaScript.
+
+🚀 Features:
+• Glassmorphism UI
+• Fully Responsive Design
+• Smooth Scrolling Navigation
+• Project Showcase
+• Skills Section
+• Education Timeline
+• Internship Experience
+• Blog Section
+• Contact Form
+• GitHub & LinkedIn Integration
+• Modern Apple-Inspired Aesthetics
+
+💻 Tech Stack:
+HTML5 • CSS3 • JavaScript
